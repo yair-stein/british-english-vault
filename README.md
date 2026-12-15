@@ -5,7 +5,7 @@
 **An all-in-one Progressive Web App (PWA) for mastering authentic British English — combining a personal vocabulary vault, structured 17-pillar curriculum, interactive writing & speaking labs, 34 mini-games, irregular verbs reference, and Gemini AI tutoring.**
 
 [![Live Demo — Vercel](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://british-english-vault.vercel.app)
-[![GitHub Pages](https://img.shields.io/badge/Mirror-GitHub_Pages-181717?style=for-the-badge&logo=github&logoColor=white)](https://yairstein2002-afk.github.io/british-english-vault/)
+[![GitHub Pages](https://img.shields.io/badge/Mirror-GitHub_Pages-181717?style=for-the-badge&logo=github&logoColor=white)](https://yair-stein.github.io/british-english-vault/)
 [![Vite](https://img.shields.io/badge/Built_with-Vite_5-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
 [![PWA Ready](https://img.shields.io/badge/PWA-Offline_Ready-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)](#-tech-stack)
 [![License: MIT](https://img.shields.io/badge/License-MIT-00247D?style=for-the-badge)](./LICENSE)
@@ -142,7 +142,7 @@ british-english-vault/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/yairstein2002-afk/british-english-vault.git
+git clone https://github.com/yair-stein/british-english-vault.git
 cd british-english-vault
 
 # 2. Install dependencies
@@ -197,7 +197,7 @@ All core features work immediately without external keys. To unlock AI features 
 ## 🌐 Deployment
 
 - **Primary Production (Vercel):** Automatically or manually deployed via `npx vercel --prod` → [british-english-vault.vercel.app](https://british-english-vault.vercel.app)
-- **Mirror (GitHub Pages):** Published from the `dist/` build to the `gh-pages` branch → [yairstein2002-afk.github.io/british-english-vault](https://yairstein2002-afk.github.io/british-english-vault/)
+- **Mirror (GitHub Pages):** Published from the `dist/` build to the `gh-pages` branch → [yair-stein.github.io/british-english-vault](https://yair-stein.github.io/british-english-vault/)
 
 ---
 
