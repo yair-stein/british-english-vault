@@ -2,6 +2,26 @@
   "name": "british-english-vault",
   "private": true,
   "version": "1.0.0",
+  "description": "All-in-one Progressive Web App for mastering British English — personal vocabulary vault, 17-pillar curriculum, 230 irregular verbs, 34 mini-games, writing & audio labs, Sunday dictation, and Gemini AI tutoring.",
+  "homepage": "https://british-english-vault.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yairstein2002-afk/british-english-vault.git"
+  },
+  "keywords": [
+    "british-english",
+    "english-learning",
+    "language-learning",
+    "vocabulary",
+    "pwa",
+    "vite",
+    "gemini-ai",
+    "supabase",
+    "irregular-verbs",
+    "gamification"
+  ],
+  "author": "Yair Stein",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "vite",
